@@ -1,0 +1,7 @@
+faiss-cpu
+flask
+flask-cors
+python-dotenv
+openai
+pymupdf
+numpy
